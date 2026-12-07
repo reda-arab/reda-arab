@@ -10,4 +10,3 @@ Previously Quantitative Researcher at **Morgan Stanley** (Fixed Income ML), and 
 #### Research & Teaching
 - **Preprint (2026):** *On the Calibration of Crowdsourcing Aggregators* — G. Singer, **R. Arab**, M. Frikha, S. Gruffaz, V. Van Olivier, N. Vayatis, A. Kalogeratos ([arXiv](https://arxiv.org/abs/2610.16815))
 - **Teaching (2026–2027):** Advanced NLP ([labs](https://github.com/reda-arab/ADNLP)) & Reinforcement Learning, CentraleSupélec
-- **Projects:** [FinAgent](https://github.com/reda-arab/FinAgent) — multi-agent LLM market simulation
